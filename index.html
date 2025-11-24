@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang = "en">
+<head>
+    <meta charset = "UTF-8">
+    <meta name = "viewport" content = "width = device-width, initial-scale = 1.0">
+    <title>Course Explorer</title>
+    <link rel = "stylesheet" href = "style.css">
+</head>
+<body>
+    <div class = "container">
+        <header>
+            <h1>Course Explorer</h1>
+            <div class = "upload-file">
+                <label for = "json-file">Load Courses (JSON)</label>
+                <input type = "file" id = "json-file" accept = ".json">
+                <div class = "error-message" id = "error-message"></div>
+            </div>
+        </header>
+        <div class = "filters">
+                <label for = "department-filter">Department:</label>
+                <select id = "department-filter">
+                    <option value = "all">All</option>
+                </select>
+        
+   
+            <label for = "level-filter">Level:</label>
+            <select id = "level-filter">
+                <option value = "all">All</option>
+            </select>
+        
+
+        
+            <label for = "credits-filter">Credits:</label>
+            <select id = "credits-filter">
+                <option value = "all">All</option>
+            </select>
+        
+
+        
+            <label for = "instructor-filter">Instructor:</label>
+            <select id = "instructor-filter">
+                <option value = "all">All</option>
+            </select>
+        
+                <label for = "sort-by">Sort By:</label>
+                <select id = "sort-by">
+                    <option value = "none">None</option>                    
+                    <option value = "id-asc">ID (A-Z)</option>
+                    <option value = "id-desc">ID (Z-A)</option>
+                    <option value = "title-asc">Title (A-Z)</option>
+                    <option value = "title-desc">Title (Z-A)</option>
+                    <option value = "sem-asc">Semester (Earlieast First)</option>
+                    <option value = "sem-desc">Semester (Latest First)</option>
+                </select>
+        </div>
+
+        <div class = "courses-container">
+            <div class = "course-list" id = "course-list">
+                <div class = "no-data">No courses loaded. Upload JSON file.</div>
+            </div>
+        </div>    
+
+        <div class = "courses-container">
+            <div class = "course-details" id = "course-details">
+                <div class = "no-data">Select a course to view.</div>
+            </div>
+        </div>
+    </div>
+
+    <script src = "script.js"></script>
+</body>
+</html>
+
+
+
+
+
